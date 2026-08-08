@@ -97,6 +97,38 @@ Na glória de Deus Pai
 
 Amém
 
+## Salmo Responsório Sl 84(85),9ab-10.11-12.13-14 (R. 8) 
+
+Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!
+
+Quero ouvir o que o Senhor irá falar: 
+é a paz que ele vai anunciar. 
+Está perto a salvação dos que o temem, 
+e a glória habitará em nossa terra. 
+
+A verdade e o amor se encontrarão, 
+a justiça e a paz se abraçarão; 
+da terra brotará a fidelidade, 
+e a justiça olhará dos altos céus. 
+
+O Senhor nos dará tudo o que é bom, 
+e a nossa terra nos dará suas colheitas; 
+a justiça andará na sua frente 
+e a salvação há de seguir os passos seus. 
+
+## Aleluia
+
+Aleluia! Aleluia! Aleluia! Aleluia!
+Aleluia! Aleluia! Aleluia! A___le__luia!
+
+Eu confio em nosso Senhor, 
+com fé, esperança e amor; 
+eu espero em sua palavra, 
+hosana, ó Senhor, vem, me salva!
+
+Aleluia! Aleluia! Aleluia! Aleluia!
+Aleluia! Aleluia! Aleluia! A___le__luia!
+
 ## É o Momento de Nossa Oferenda
 
 É o momento de nossa oferenda  
@@ -242,7 +274,16 @@ Então, abra o coração e comece a louvar
 Sinta o gosto do céu que se derrama no altar
 Que o anjo já vem com a bênção nas mãos
 
-Tem anjos voando neste lugar  
-No meio do povo, em cima do altar
+Tem anjos voando neste lugar
+No meio do povo e em cima do altar
 Subindo e descendo em todas as direções
-Não sei se a Igreja subiu ou se o céu desceu
+Não sei se a igreja subiu ou se o céu desceu
+Só sei que está cheio de anjos de Deus
+Porque o próprio Deus está aqui
+
+Quando os anjos passeiam a igreja se alegra
+Ela canta, ela chora, ela ri e congrega
+Abala o inferno e dissipa o mal
+Sinta o vento das asas dos anjos agora
+Confia irmão pois é a tua hora
+A benção chegou e você vai levar
